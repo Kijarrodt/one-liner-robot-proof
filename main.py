@@ -10,7 +10,10 @@ from pathlib import Path
 
 
 class EntryBuilder:
-    """Keeps the entry as word-by-word pieces and stitches them up."""
+    """Keeps the entry as word-by-word pieces and stitches them into one line."""
+
+    # Each piece is one word (or the em dash); render() joins them with
+    # single spaces, so the finished sentence is built, never typed twice.
 
     PIECES = (
         "I",
